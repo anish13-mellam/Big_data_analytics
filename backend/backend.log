@@ -1,0 +1,19 @@
+Backend Server running on port 3001
+{"level":"INFO","timestamp":"2026-05-04T18:22:48.580Z","logger":"kafkajs","message":"[Consumer] Starting","groupId":"backend-web-group"}
+{"level":"ERROR","timestamp":"2026-05-04T18:22:48.587Z","logger":"kafkajs","message":"[Connection] Response GroupCoordinator(key: 10, version: 2)","broker":"localhost:9092","clientId":"drone-backend","error":"The group coordinator is not available","correlationId":6,"size":55}
+{"level":"INFO","timestamp":"2026-05-04T18:22:52.317Z","logger":"kafkajs","message":"[ConsumerGroup] Consumer has joined the group","groupId":"backend-web-group","memberId":"drone-backend-113b1b21-dad9-4262-b914-b16fe0a94d73","leaderId":"drone-backend-113b1b21-dad9-4262-b914-b16fe0a94d73","isLeader":true,"memberAssignment":{"drone-location":[0],"drone-status":[0],"collision-alerts":[0],"task-requests":[0],"drone-commands":[0]},"groupProtocol":"RoundRobinAssigner","duration":3737}
+Client connected: VrzhsnOWOLLSFI4RAAAB
+Published command: {
+  action: 'move',
+  drone_id: 'D2',
+  target_lat: 12.969681870961548,
+  target_lng: 77.60518296840041
+}
+Published command: {
+  action: 'move',
+  drone_id: 'D2',
+  target_lat: 12.968970920948633,
+  target_lng: 77.60084928121356
+}
+Client disconnected: VrzhsnOWOLLSFI4RAAAB
+Client connected: 0cgxgRYotBrCIm-pAAAD
